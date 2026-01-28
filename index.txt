@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Belajar tailwind</title>
+    <link rel="stylesheet" href="src/output.css" />
+  </head>
+  <body class="bg-gray-100">
+    <div
+      class="flex flex-col sm:flex-row justify-between items-center bg-sky-500 p-2"
+    >
+      <div>LOGO</div>
+      <div class="space-x-4 mt-2 sm:mt-0">
+        <a
+          href="https://www.youtube.com/"
+          class="hover:bg-amber-300 p-1 rounded-md"
+          >Home</a
+        >
+        <a href="" class="hover:bg-amber-300 p-1 rounded-md">About</a>
+        <a href="" class="hover:bg-amber-300 p-1 rounded-md">Contact</a>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 p-4">
+      <div class="bg-blue-300 p-6 flex flex-col">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQve8xd9hjjxujkiBh9D1zLeHaGQ0MdLeqAfg&s"
+          alt=""
+          class="justify-center"
+        />
+        <p class="text-center font-bold m-auto">Gini Caranya</p>
+      </div>
+      <div class="bg-blue-300 p-6 flex flex-col">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQve8xd9hjjxujkiBh9D1zLeHaGQ0MdLeqAfg&s"
+          alt=""
+        />
+        <p class="text-center font-bold">Gini Caranya</p>
+      </div>
+      <div class="bg-blue-300 p-6 flex flex-col">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQve8xd9hjjxujkiBh9D1zLeHaGQ0MdLeqAfg&s"
+          alt=""
+        />
+        <p class="text-center font-bold">Gini Caranya</p>
+      </div>
+      <div class="bg-blue-300 p-6 flex flex-col mt-auto">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQve8xd9hjjxujkiBh9D1zLeHaGQ0MdLeqAfg&s"
+          alt=""
+        />
+        <p class="text-center font-bold">Gini Caranya</p>
+      </div>
+      <div class="bg-blue-300 p-6 flex flex-col">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQve8xd9hjjxujkiBh9D1zLeHaGQ0MdLeqAfg&s"
+          alt=""
+        />
+        <p class="text-center font-bold">Gini Caranya</p>
+      </div>
+      <div class="bg-blue-300 p-6 flex flex-col">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQve8xd9hjjxujkiBh9D1zLeHaGQ0MdLeqAfg&s"
+          alt=""
+        />
+        <p class="text-center font-bold">Gini Caranya</p>
+      </div>
+    </div>
+
+    <div
+      class="bg-sky-400 mx-auto mt-6 w-4/6 p-4 sm:p-6 md:pt-8 rounded-lg hover:bg-slate-950 hover:text-white shadow-xl hover:scale-105 transition"
+    >
+      <img
+        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQve8xd9hjjxujkiBh9D1zLeHaGQ0MdLeqAfg&s"
+        alt="Profile"
+        class="w-48 h-48 mx-auto rounded-full my-4"
+      />
+      <h1 class="text-3xl font-bold text-center">Joni Jon</h1>
+      <p class="mt-2 text-center font-medium">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Similique
+        dolorum deleniti eaque laudantium quis incidunt?
+      </p>
+      <div class="flex justify-center space-x-4 mt-4">
+        <button
+          class="bg-indigo-900 px-4 py-2 rounded-full text-white hover:bg-indigo-500 transition"
+        >
+          Follow
+        </button>
+        <button
+          class="bg-red-900 px-4 py-2 rounded-full text-white hover:bg-indigo-500 transition"
+        >
+          Message
+        </button>
+      </div>
+    </div>
+    <div class="bg-sky-600 p-4 m-auto mt-9">
+      <h1 class="bg-white p-8 font-bold w-80 mx-auto h-20">
+        Typography & Styling Lanjutan
+      </h1>
+      <div class="bg-white m-4 p-2 text-center">
+        <h1>UKURAN FONT</h1>
+        <p class="text-xs">Text Xs :Ukuran Text untuk Text sangat kecil</p>
+        <p class="text-sm">Text Sm :Ukuran Text untuk Text kecil</p>
+        <p class="text-base">Text Base :Ukuran Text untuk Text default</p>
+        <p class="text-lg">Text Lg :Ukuran Text untuk Text besar</p>
+        <p class="text-xl">
+          Text Xl :Ukuran Text untuk Text untuk heading( sangat besar)
+        </p>
+      </div>
+      <div class="bg-white m-4 p-2 text-center">
+        <h1>KETEBALAN FONT</h1>
+        <p class="font-thin">
+          font-thin : teks sangat tipis (font-weight: 100)
+        </p>
+
+        <p class="font-light">font-light : teks tipis (font-weight: 300)</p>
+
+        <p class="font-normal">
+          font-normal : teks normal/standar (font-weight: 400)
+        </p>
+
+        <p class="font-medium">
+          font-medium : teks agak tebal (font-weight: 500)
+        </p>
+
+        <p class="font-semibold">
+          font-semibold : teks cukup tebal (font-weight: 600)
+        </p>
+
+        <p class="font-bold">font-bold : teks tebal (font-weight: 700)</p>
+
+        <p class="font-extrabold">
+          font-extrabold : teks sangat tebal (font-weight: 800)
+        </p>
+
+        <p class="font-black">
+          font-black : teks paling tebal (font-weight: 900)
+        </p>
+      </div>
+      <div class="bg-white m-4 p-2 text-center">
+        <h1 class="tracking-widest font-bold">LETTER SPACING</h1>
+
+        <p class="tracking-tighter">tracking-tighter : huruf sangat rapat</p>
+        <p class="tracking-tight">tracking-tight : huruf agak rapat</p>
+        <p class="tracking-normal">tracking-normal : huruf normal</p>
+        <p class="tracking-wide">tracking-wide : huruf agak renggang</p>
+        <p class="tracking-wider">tracking-wider : huruf lebih renggang</p>
+        <p class="tracking-widest">tracking-widest : huruf paling renggang</p>
+      </div>
+      <div class="bg-white m-4 p-2">
+        <h1 class="tracking-widest font-bold text-center">ALIGN TEXT</h1>
+
+        <p class="text-left">text-left : tulisan rata kiri</p>
+        <p class="text-right">text-right : tulisan rata kanan</p>
+        <p class="text-center">text-center: tulisan rata tengah</p>
+        <p class="text-justify">text-justify :tulisan rata kiri dan kanan</p>
+      </div>
+      <div class="bg-white m-4 p-2">
+        <div class="bg-white m-4 p-2 text-center">
+          <h1>LINE HEIGHT</h1>
+
+          <p class="leading-none">
+            leading-none : tanpa jarak tambahan antar baris (line-height: 1)
+            <br />
+            leading-none : tanpa jarak tambahan antar baris (line-height: 1)
+          </p>
+          <br />
+
+          <p class="leading-tight">
+            leading-tight : jarak antar baris rapat (line-height: 1.25)<br />
+            leading-tight : jarak antar baris rapat (line-height: 1.25)
+          </p>
+          <br />
+
+          <p class="leading-snug">
+            leading-snug : jarak antar baris agak rapat (line-height: 1.375)<br />
+            leading-snug : jarak antar baris agak rapat (line-height: 1.375)
+          </p>
+          <br />
+
+          <p class="leading-normal">
+            leading-normal : jarak standar antar baris (line-height: 1.5) <br />
+            leading-normal : jarak standar antar baris (line-height: 1.5)
+          </p>
+          <br />
+
+          <p class="leading-relaxed">
+            leading-relaxed : jarak antar baris agak renggang (line-height:)
+            <br />
+            leading-relaxed : jarak antar baris agak renggang (line-height:
+            1.625)
+          </p>
+          <br />
+
+          <p class="leading-loose">
+            leading-loose : jarak antar baris renggang sekali (line-height: 2)
+            <br />
+            leading-loose : jarak antar baris renggang sekali (line-height: 2)
+          </p>
+        </div>
+        <div class="bg-white m-4 p-4 text-center">
+          <h1>GRADIENT DI TEXT</h1>
+          <h1
+            class="text-4xl font-bold bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 bg-clip-text text-transparent"
+          >
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet,
+            dignissimos.
+          </h1>
+        </div>
+      </div>
+    </div>
+    <div class="bg-blue-900 text-white text-center w-4/6 mx-auto mt-20">
+      <h1 class="font-bold text-2xl">BELAJAR COSTUM WARNA DI TAILWIND</h1>
+      <p>costum warna melalui file tailwind.config.js :</p>
+      <p class="font-monospace text-brand-l">
+        module.exports = { content: ["./index.html",<br />
+        "./src/**/*.{js,ts,jsx,tsx}"], theme: { extend: { colors: { brand: {<br />
+        light: "#3AB0FF", DEFAULT: "#008CFF", dark: "#005BBB", }, }, }, },<br />
+        plugins: [], }
+      </p>
+    </div>
+    <div>
+      h1
+    </div>
+  </body>
+</html>
